@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#42A5F5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="80" fill="#1565C0"/>
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold" fill="white">06 典型实例</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="white" fill-opacity="0.8">Spring-Mass &amp; Pendulum</text>
+
+  <!-- Left: Spring-Mass Oscillator -->
+  <rect x="60" y="110" width="560" height="420" fill="white" rx="12" stroke="#1565C0" stroke-width="2"/>
+
+  <text x="90" y="150" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1565C0">弹簧振子 (Spring-Mass Oscillator)</text>
+
+  <!-- Spring-mass diagram -->
+  <g transform="translate(340, 280)">
+    <!-- Wall -->
+    <rect x="-150" y="-60" width="20" height="120" fill="#757575" rx="2"/>
+    <rect x="-155" y="-55" width="5" height="110" fill="#9E9E9E"/>
+
+    <!-- Spring coils -->
+    <path d="M-130,-40 Q-120,-50 -110,-40 Q-100,-30 -90,-40 Q-80,-50 -70,-40 Q-60,-30 -50,-40 L-50,40 Q-60,30 -70,40 Q-80,50 -90,40 Q-100,30 -110,40 Q-120,50 -130,40 Z"
+          fill="none" stroke="#1565C0" stroke-width="3"/>
+
+    <!-- Mass -->
+    <circle cx="0" cy="0" r="40" fill="#1565C0"/>
+    <text x="0" y="8" text-anchor="middle" fill="white" font-size="20" font-weight="bold" font-family="Arial">m</text>
+
+    <!-- Equilibrium line -->
+    <line x1="-180" y1="0" x2="100" y2="0" stroke="#0D47A1" stroke-width="1" stroke-dasharray="5,5" stroke-opacity="0.5"/>
+
+    <!-- Displacement indicators -->
+    <path d="M50,-60 L80,-60" stroke="#0D47A1" stroke-width="2"/>
+    <path d="M75,-65 L80,-60 L85,-65" fill="none" stroke="#0D47A1" stroke-width="2"/>
+    <text x="65" y="-70" text-anchor="middle" font-family="Cambria Math" font-size="14" fill="#0D47A1">x</text>
+
+    <!-- Force indicator -->
+    <path d="M0,-60 L-40,-60" stroke="#E53935" stroke-width="2"/>
+    <path d="M-45,-65 L-40,-60 L-35,-65" fill="none" stroke="#E53935" stroke-width="2"/>
+    <text x="-20" y="-70" text-anchor="middle" font-family="Cambria Math" font-size="14" fill="#E53935">F</text>
+  </g>
+
+  <!-- Formula box -->
+  <rect x="90" y="380" width="500" height="120" fill="#1565C0" fill-opacity="0.06" rx="8"/>
+
+  <text x="110" y="410" font-family="Cambria Math, Times New Roman, serif" font-size="16" fill="#212121">角频率：ω = √(k/m)</text>
+  <text x="110" y="440" font-family="Cambria Math, Times New Roman, serif" font-size="16" fill="#212121">周期：T = 2π√(m/k)</text>
+  <text x="110" y="470" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">
+    适用于：水平弹簧振子、竖直弹簧振子
+  </text>
+
+  <!-- Right: Simple Pendulum -->
+  <rect x="660" y="110" width="560" height="420" fill="white" rx="12" stroke="#42A5F5" stroke-width="2"/>
+
+  <text x="690" y="150" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1565C0">单摆 (Simple Pendulum)</text>
+
+  <!-- Pendulum diagram -->
+  <g transform="translate(940, 200)">
+    <!-- Pivot point -->
+    <circle cx="0" cy="0" r="8" fill="#757575"/>
+
+    <!-- String -->
+    <line x1="0" y1="0" x2="0" y2="120" stroke="#42A5F5" stroke-width="3"/>
+
+    <!-- Bob -->
+    <circle cx="0" cy="130" r="30" fill="#42A5F5"/>
+    <text x="0" y="136" text-anchor="middle" fill="white" font-size="16" font-weight="bold" font-family="Arial">m</text>
+
+    <!-- Equilibrium position (dashed) -->
+    <line x1="0" y1="0" x2="0" y2="130" stroke="#9E9E9E" stroke-width="1" stroke-dasharray="5,5"/>
+
+    <!-- Current position (θ) -->
+    <line x1="0" y1="0" x2="0" y2="130" stroke="#0D47A1" stroke-width="2"/>
+
+    <!-- Arc showing angle -->
+    <path d="M0,20 A30,30 0 0,1 0,130" fill="none" stroke="#0D47A1" stroke-width="1.5"/>
+
+    <!-- Labels -->
+    <text x="-20" y="15" font-family="Cambria Math" font-size="14" fill="#0D47A1">θ</text>
+    <text x="-50" y="65" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#212121">摆长 L</text>
+
+    <!-- Gravity arrow -->
+    <line x1="0" y1="130" x2="0" y2="180" stroke="#E53935" stroke-width="2"/>
+    <path d="M-5,175 L0,185 L5,175" fill="none" stroke="#E53935" stroke-width="2"/>
+    <text x="10" y="165" font-family="Arial" font-size="12" fill="#E53935">g</text>
+
+    <!-- Tension arrow -->
+    <line x1="0" y1="130" x2="0" y2="100" stroke="#4CAF50" stroke-width="2"/>
+    <path d="M-5,105 L0,95 L5,105" fill="none" stroke="#4CAF50" stroke-width="2"/>
+    <text x="10" y="115" font-family="Arial" font-size="12" fill="#4CAF50">T</text>
+  </g>
+
+  <!-- Conditions and formula -->
+  <rect x="690" y="380" width="500" height="120" fill="#42A5F5" fill-opacity="0.06" rx="8"/>
+
+  <text x="710" y="410" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">成立条件：</text>
+  <text x="710" y="435" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">摆角 θ &lt; 5°（小角度近似）</text>
+
+  <text x="710" y="465" font-family="Cambria Math, Times New Roman, serif" font-size="18" font-weight="bold" fill="#0D47A1">周期：T = 2π√(L/g)</text>
+
+  <!-- Comparison table -->
+  <rect x="60" y="560" width="1160" height="90" fill="white" rx="12" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="90" y="590" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">对比</text>
+
+  <g transform="translate(90, 605)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="13" fill="#757575">| </text>
+    <text x="30" y="20" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#212121">弹簧振子：</text>
+    <text x="150" y="20" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#0D47A1">T = 2π√(m/k)</text>
+    <text x="380" y="20" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">周期由</text>
+    <text x="440" y="20" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#212121">m</text>
+    <text x="460" y="20" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">和</text>
+    <text x="490" y="20" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#212121">k</text>
+    <text x="510" y="20" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">决定</text>
+
+    <text x="0" y="45" font-family="Arial, sans-serif" font-size="13" fill="#757575">| </text>
+    <text x="30" y="45" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#212121">单摆：</text>
+    <text x="100" y="45" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#0D47A1">T = 2π√(L/g)</text>
+    <text x="320" y="45" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">周期由</text>
+    <text x="380" y="45" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#212121">L</text>
+    <text x="400" y="45" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757595">和</text>
+    <text x="430" y="45" font-family="Cambria Math, Times New Roman, serif" font-size="13" fill="#212121">g</text>
+    <text x="450" y="45" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">决定</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0"/>
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">08</text>
+</svg>

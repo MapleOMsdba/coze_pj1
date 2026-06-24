@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#42A5F5" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#42A5F5" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <rect width="1280" height="720" fill="url(#bgGradient)" />
+
+  
+  <rect x="0" y="0" width="1280" height="6" fill="url(#titleGradient)" />
+
+  
+  <circle cx="1150" cy="150" r="180" fill="#1565C0" fill-opacity="0.05" />
+  <circle cx="1180" cy="180" r="120" fill="#42A5F5" fill-opacity="0.08" />
+  <circle cx="100" cy="600" r="150" fill="#1565C0" fill-opacity="0.04" />
+
+  
+  <g transform="translate(900, 400)">
+    
+    <path fill="#757575" d="M-78,-60 H-62 A2,2 0 0 1 -60,-58 V58 A2,2 0 0 1 -62,60 H-78 A2,2 0 0 1 -80,58 V-58 A2,2 0 0 1 -78,-60 Z" />
+    
+    <path d="M-60,-20 Q-55,-30 -50,-20 Q-45,-10 -40,-20 Q-35,-30 -30,-20 Q-25,-10 -20,-20 Q-15,-30 -10,-20 Q-5,-10 0,-20 L0,20 Q-5,10 -10,20 Q-15,30 -20,20 Q-25,10 -30,20 Q-35,30 -40,20 Q-45,10 -50,20 Q-55,30 -60,20 Z" fill="none" stroke="#1565C0" stroke-width="3" />
+    
+    <circle cx="20" cy="0" r="35" fill="#1565C0" />
+    <text x="20" y="6" text-anchor="middle" fill="white" font-size="14" font-weight="bold">m</text>
+    
+    <path d="M70,0 L100,0 M95,-8 L105,0 L95,8" stroke="#0D47A1" stroke-width="2" fill="none" />
+  </g>
+
+  
+  <path d="M50,550 Q150,500 250,550 Q350,600 450,550 Q550,500 650,550 Q750,600 850,550" stroke="#1565C0" stroke-width="2" fill="none" stroke-opacity="0.3" />
+  <path d="M100,570 Q200,520 300,570 Q400,620 500,570 Q600,520 700,570" stroke="#42A5F5" stroke-width="1.5" fill="none" stroke-opacity="0.2" />
+
+  
+  <text x="100" y="300" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="bold" fill="#212121">简谐运动</text>
+
+  
+  <text x="100" y="360" font-family="Arial, sans-serif" font-size="28" fill="#1565C0">Simple Harmonic Motion</text>
+
+  
+  <path fill="url(#titleGradient)" d="M102,390 H298 A2,2 0 0 1 300,392 V392 A2,2 0 0 1 298,394 H102 A2,2 0 0 1 100,392 V392 A2,2 0 0 1 102,390 Z" />
+
+  
+  <text x="100" y="440" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" fill="#757575">大学物理 · University Physics</text>
+
+  
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0" />
+  <text x="100" y="706" font-family="Arial, sans-serif" font-size="14" fill="white">Chapter 01 | 机械振动</text>
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">2026</text>
+</svg>

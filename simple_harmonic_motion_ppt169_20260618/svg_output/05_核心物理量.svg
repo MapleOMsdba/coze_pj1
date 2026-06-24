@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#42A5F5"/>
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#42A5F5" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="80" fill="#1565C0"/>
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold" fill="white">03 核心物理量</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="white" fill-opacity="0.8">Amplitude, Period, Frequency &amp; Phase</text>
+
+  <!-- Four cards in 2x2 grid -->
+  <!-- Card 1: Amplitude -->
+  <rect x="60" y="110" width="560" height="170" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="100" cy="150" r="25" fill="#1565C0"/>
+  <text x="100" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">A</text>
+  <text x="140" y="155" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">振幅 (Amplitude)</text>
+
+  <text x="90" y="195" font-family="Cambria Math, Times New Roman, serif" font-size="24" font-weight="bold" fill="#0D47A1">A = x_max</text>
+  <text x="90" y="230" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#757575">
+    物体离开平衡位置的最大位移的绝对值
+  </text>
+  <text x="90" y="260" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#9E9E9E">
+    表示振动的强弱程度
+  </text>
+
+  <!-- Card 2: Period -->
+  <rect x="660" y="110" width="560" height="170" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="700" cy="150" r="25" fill="#1565C0"/>
+  <text x="700" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">T</text>
+  <text x="740" y="155" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">周期 (Period)</text>
+
+  <text x="690" y="195" font-family="Cambria Math, Times New Roman, serif" font-size="24" font-weight="bold" fill="#0D47A1">T = 2π/ω = 2π√(m/k)</text>
+  <text x="690" y="230" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#757575">
+    完成一次完整振动所需的时间
+  </text>
+  <text x="690" y="260" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#9E9E9E">
+    单位：秒 (s)
+  </text>
+
+  <!-- Card 3: Frequency -->
+  <rect x="60" y="310" width="560" height="170" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="100" cy="350" r="25" fill="#1565C0"/>
+  <text x="100" y="357" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">f</text>
+  <text x="140" y="355" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">频率 (Frequency)</text>
+
+  <text x="90" y="395" font-family="Cambria Math, Times New Roman, serif" font-size="24" font-weight="bold" fill="#0D47A1">f = 1/T = ω/2π</text>
+  <text x="90" y="430" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#757575">
+    单位时间内完成的振动次数
+  </text>
+  <text x="90" y="460" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#9E9E9E">
+    单位：赫兹 (Hz)
+  </text>
+
+  <!-- Card 4: Phase -->
+  <rect x="660" y="310" width="560" height="170" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="700" cy="350" r="25" fill="#1565C0"/>
+  <text x="700" y="357" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">φ</text>
+  <text x="740" y="355" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">相位 (Phase)</text>
+
+  <text x="690" y="395" font-family="Cambria Math, Times New Roman, serif" font-size="24" font-weight="bold" fill="#0D47A1">ωt + φ</text>
+  <text x="690" y="430" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#757575">
+    描述振动状态的物理量
+  </text>
+  <text x="690" y="460" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#9E9E9E">
+    φ：初相位 (t=0时的相位)
+  </text>
+
+  <!-- Bottom: Important relationship -->
+  <rect x="60" y="510" width="1160" height="100" fill="white" rx="12" stroke="#0D47A1" stroke-width="2"/>
+  <text x="90" y="545" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0D47A1">重要关系</text>
+
+  <text x="90" y="585" font-family="Cambria Math, Times New Roman, serif" font-size="28" font-weight="bold" fill="#1565C0">ω = 2πf = 2π/T</text>
+
+  <g transform="translate(500, 555)">
+    <text x="0" y="20" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#757575">三者相互关联，已知其一可求其他</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0"/>
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">05</text>
+</svg>

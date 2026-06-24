@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#42A5F5"/>
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#42A5F5" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="80" fill="#1565C0"/>
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold" fill="white">07 应用场景</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="white" fill-opacity="0.8">Applications</text>
+
+  <!-- Application cards in 2x3 grid -->
+  <!-- Card 1: Sensors -->
+  <rect x="60" y="110" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="100" cy="155" r="28" fill="#1565C0"/>
+  <text x="100" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">⚡</text>
+  <text x="145" y="145" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">振动传感器</text>
+  <text x="145" y="170" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">利用简谐运动原理</text>
+  <text x="145" y="190" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">检测振动加速度</text>
+  <text x="145" y="215" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">汽车安全气囊 · 手机陀螺仪</text>
+
+  <!-- Card 2: Clocks -->
+  <rect x="455" y="110" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="495" cy="155" r="28" fill="#1565C0"/>
+  <text x="495" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">🕐</text>
+  <text x="540" y="145" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">精密计时</text>
+  <text x="540" y="170" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">利用周期稳定性</text>
+  <text x="540" y="190" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">实现精确计时</text>
+  <text x="540" y="215" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">摆钟 · 石英晶体振荡器</text>
+
+  <!-- Card 3: Sound -->
+  <rect x="850" y="110" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="890" cy="155" r="28" fill="#1565C0"/>
+  <text x="890" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">🔊</text>
+  <text x="935" y="145" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">声学研究</text>
+  <text x="935" y="170" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">声波本质是空气</text>
+  <text x="935" y="190" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">的纵振动</text>
+  <text x="935" y="215" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">乐器设计 · 语音识别</text>
+
+  <!-- Card 4: Bridges -->
+  <rect x="60" y="295" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="100" cy="340" r="28" fill="#1565C0"/>
+  <text x="100" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">🏗</text>
+  <text x="145" y="330" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">结构工程</text>
+  <text x="145" y="355" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">考虑结构振动的</text>
+  <text x="145" y="375" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">共振问题</text>
+  <text x="145" y="400" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">桥梁设计 · 建筑抗震</text>
+
+  <!-- Card 5: Seismology -->
+  <rect x="455" y="295" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="495" cy="340" r="28" fill="#1565C0"/>
+  <text x="495" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">🌍</text>
+  <text x="540" y="330" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">地震监测</text>
+  <text x="540" y="355" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">地震波与建筑物</text>
+  <text x="540" y="375" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">的共振效应</text>
+  <text x="540" y="400" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">地震仪 · 预警系统</text>
+
+  <!-- Card 6: Optics -->
+  <rect x="850" y="295" width="370" height="160" fill="url(#cardGradient)" rx="12" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="890" cy="340" r="28" fill="#1565C0"/>
+  <text x="890" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">💡</text>
+  <text x="935" y="330" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#212121">光学应用</text>
+  <text x="935" y="355" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">光的干涉与衍射</text>
+  <text x="935" y="375" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#757575">基于波动理论</text>
+  <text x="935" y="400" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#9E9E9E">干涉仪 · 全息摄影</text>
+
+  <!-- Resonance warning section -->
+  <rect x="60" y="485" width="1160" height="150" fill="white" rx="12" stroke="#E53935" stroke-width="2"/>
+
+  <text x="90" y="520" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="bold" fill="#E53935">⚠ 共振 (Resonance) — 重要概念</text>
+
+  <text x="90" y="555" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#212121">
+    当外界驱动力的频率接近系统固有频率时，振幅会急剧增大。
+  </text>
+
+  <text x="90" y="585" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">
+    • 塔科马海峡吊桥倒塌（1940）— 风致振动频率与桥固有频率共振
+  </text>
+  <text x="90" y="605" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">
+    • 士兵齐步过桥倒塌 — 步伐频率与桥固有频率共振
+  </text>
+
+  <!-- Footer -->
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0"/>
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">09</text>
+</svg>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#42A5F5" />
+    </linearGradient>
+    <linearGradient id="footerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D47A1" />
+      <stop offset="100%" stop-color="#1565C0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="url(#footerGradient)" />
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold" fill="white">08 章节小结</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="white" fill-opacity="0.8">Summary</text>
+
+  
+  <path fill="white" stroke="#1565C0" stroke-width="2" d="M72,100 H808 A12,12 0 0 1 820,112 V568 A12,12 0 0 1 808,580 H72 A12,12 0 0 1 60,568 V112 A12,12 0 0 1 72,100 Z" />
+
+  <text x="90" y="135" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1565C0">核心公式汇总</text>
+
+  
+  <path fill="#1565C0" fill-opacity="0.1" d="M86,150 H794 A6,6 0 0 1 800,156 V179 A6,6 0 0 1 794,185 H86 A6,6 0 0 1 80,179 V156 A6,6 0 0 1 86,150 Z" />
+  <text x="120" y="174" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">物理量</text>
+  <text x="350" y="174" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">公式</text>
+  <text x="600" y="174" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">说明</text>
+
+  
+  <g font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14">
+    
+    <line x1="80" y1="195" x2="800" y2="195" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="220" fill="#212121">回复力</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">F = −kx</text>
+    <text x="600" fill="#757575">方向指向平衡位置</text>
+
+    
+    <line x1="80" y1="245" x2="800" y2="245" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="270" fill="#212121">运动方程</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">x = A cos(ωt + φ)</text>
+    <text x="600" fill="#757575">位移随时间变化</text>
+
+    
+    <line x1="80" y1="295" x2="800" y2="295" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="320" fill="#212121">角频率</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">ω = √(k/m)</text>
+    <text x="600" fill="#757575">弹簧振子</text>
+
+    
+    <line x1="80" y1="345" x2="800" y2="345" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="370" fill="#212121">速度</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">v = −Aω sin(ωt + φ)</text>
+    <text x="600" fill="#757575">与位移相差 π/2</text>
+
+    
+    <line x1="80" y1="395" x2="800" y2="395" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="420" fill="#212121">加速度</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">a = −ω²x</text>
+    <text x="600" fill="#757575">与位移成正比</text>
+
+    
+    <line x1="80" y1="445" x2="800" y2="445" stroke="#E0E0E0" stroke-width="1" />
+    <text x="120" y="470" fill="#212121">机械能</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">E = ½kA²</text>
+    <text x="600" fill="#757575">守恒</text>
+
+    
+    <text x="120" y="520" fill="#212121">周期（弹簧）</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">T = 2π√(m/k)</text>
+
+    
+    <text x="120" y="555" fill="#212121">周期（单摆）</text>
+    <text x="350" font-family="Cambria Math, Times New Roman, serif" font-weight="bold" fill="#0D47A1">T = 2π√(L/g)</text>
+  </g>
+
+  
+  <path fill="#1565C0" fill-opacity="0.08" stroke="#1565C0" stroke-width="1" d="M862,100 H1208 A12,12 0 0 1 1220,112 V308 A12,12 0 0 1 1208,320 H862 A12,12 0 0 1 850,308 V112 A12,12 0 0 1 862,100 Z" />
+
+  <text x="880" y="135" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">核心要点</text>
+
+  <g transform="translate(880, 155)">
+    <circle cx="8" cy="8" r="5" fill="#1565C0" />
+    <text x="25" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">回复力 F = −kx</text>
+  </g>
+  <g transform="translate(880, 190)">
+    <circle cx="8" cy="8" r="5" fill="#1565C0" />
+    <text x="25" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">运动方程：余弦/正弦函数</text>
+  </g>
+  <g transform="translate(880, 225)">
+    <circle cx="8" cy="8" r="5" fill="#1565C0" />
+    <text x="25" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">ω = √(k/m) 决定振动快慢</text>
+  </g>
+  <g transform="translate(880, 260)">
+    <circle cx="8" cy="8" r="5" fill="#1565C0" />
+    <text x="25" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">机械能守恒</text>
+  </g>
+
+  
+  <path fill="white" stroke="#42A5F5" stroke-width="1" d="M862,340 H1208 A12,12 0 0 1 1220,352 V568 A12,12 0 0 1 1208,580 H862 A12,12 0 0 1 850,568 V352 A12,12 0 0 1 862,340 Z" />
+
+  <text x="880" y="375" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">学习目标</text>
+
+  <g transform="translate(880, 395)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">✓</text>
+    <text x="20" y="25" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">理解简谐运动定义</text>
+  </g>
+  <g transform="translate(880, 435)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">✓</text>
+    <text x="20" y="25" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">掌握核心公式推导</text>
+  </g>
+  <g transform="translate(880, 475)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">✓</text>
+    <text x="20" y="25" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">理解能量转化规律</text>
+  </g>
+  <g transform="translate(880, 515)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#1565C0">✓</text>
+    <text x="20" y="25" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#212121">了解典型实例与应用</text>
+  </g>
+
+  
+  <path fill="url(#titleGradient)" d="M68,600 H1212 A8,8 0 0 1 1220,608 V652 A8,8 0 0 1 1212,660 H68 A8,8 0 0 1 60,652 V608 A8,8 0 0 1 68,600 Z" />
+  <text x="640" y="638" text-anchor="middle" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="bold" fill="white">感谢聆听 · Thank You</text>
+
+  
+  <rect x="0" y="680" width="1280" height="40" fill="url(#footerGradient)" />
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">10</text>
+</svg>

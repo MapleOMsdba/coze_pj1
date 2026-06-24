@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="100%" stop-color="#42A5F5" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#42A5F5" stop-opacity="0.03" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <rect x="0" y="0" width="1280" height="80" fill="#1565C0" />
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="bold" fill="white">01 基本概念</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="16" fill="white" fill-opacity="0.8">Definition &amp; Restoring Force</text>
+
+  
+  
+  <path fill="url(#cardGradient)" stroke="#1565C0" stroke-width="1" stroke-opacity="0.3" d="M72,110 H1208 A12,12 0 0 1 1220,122 V218 A12,12 0 0 1 1208,230 H72 A12,12 0 0 1 60,218 V122 A12,12 0 0 1 72,110 Z" />
+
+  <text x="90" y="145" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1565C0">简谐运动定义</text>
+
+  <text x="90" y="180" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#212121">
+    <tspan>当物体受到的作用力与位移成正比，且方向始终指向平衡位置时，物体所做的运动即为</tspan>
+    <tspan font-weight="bold" fill="#0D47A1">简谐运动</tspan>
+    <tspan>（Simple Harmonic Motion, SHM）。</tspan>
+  </text>
+
+  
+  <g transform="translate(800, 180)">
+    
+    <path fill="#757575" d="M-48,-40 H-37 A2,2 0 0 1 -35,-38 V38 A2,2 0 0 1 -37,40 H-48 A2,2 0 0 1 -50,38 V-38 A2,2 0 0 1 -48,-40 Z" />
+    <rect x="-55" y="-35" width="5" height="70" fill="#9E9E9E" />
+
+    
+    <path d="M-35,-20 Q-28,-30 -21,-20 Q-14,-10 -7,-20 Q0,-30 7,-20 Q14,-10 21,-20 Q28,-30 35,-20 L35,20 Q28,10 21,20 Q14,30 7,20 Q0,30 -7,20 Q-14,10 -21,20 Q-28,30 -35,20 Z" fill="none" stroke="#1565C0" stroke-width="2.5" />
+
+    
+    <circle cx="55" cy="0" r="30" fill="#1565C0" />
+    <text x="55" y="6" text-anchor="middle" fill="white" font-size="16" font-weight="bold" font-family="Arial">m</text>
+
+    
+    <line x1="-80" y1="0" x2="100" y2="0" stroke="#0D47A1" stroke-width="1" stroke-dasharray="5,5" stroke-opacity="0.5" />
+    <text x="105" y="5" font-family="Arial" font-size="12" fill="#0D47A1">平衡位置</text>
+
+    
+    <line x1="85" y1="-50" x2="130" y2="-50" stroke="#0D47A1" stroke-width="2" />
+    <polygon points="135,-45 130,-50 130,-55" fill="#0D47A1" />
+    <text x="110" y="-58" text-anchor="middle" font-family="Arial" font-size="14" fill="#0D47A1">x</text>
+
+    
+    <line x1="55" y1="-50" x2="20" y2="-50" stroke="#E53935" stroke-width="2" />
+    <polygon points="15,-45 20,-50 20,-55" fill="#E53935" />
+    <text x="38" y="-58" text-anchor="middle" font-family="Arial" font-size="14" fill="#E53935">F</text>
+  </g>
+
+  
+  <path fill="white" stroke="#1565C0" stroke-width="2" d="M72,260 H548 A12,12 0 0 1 560,272 V408 A12,12 0 0 1 548,420 H72 A12,12 0 0 1 60,408 V272 A12,12 0 0 1 72,260 Z" />
+
+  <text x="90" y="295" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">回复力公式</text>
+
+  
+  <text x="90" y="350" font-family="Cambria Math, Times New Roman, serif" font-size="42" font-weight="bold" fill="#0D47A1">F = −kx</text>
+
+  
+  <text x="90" y="390" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">
+    <tspan>F：回复力 (Restoring Force)</tspan>
+  </text>
+  <text x="90" y="410" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#757575">
+    <tspan>k：劲度系数 (Spring Constant)</tspan>
+  </text>
+
+  
+  <path fill="white" stroke="#42A5F5" stroke-width="1" d="M612,260 H1208 A12,12 0 0 1 1220,272 V408 A12,12 0 0 1 1208,420 H612 A12,12 0 0 1 600,408 V272 A12,12 0 0 1 612,260 Z" />
+
+  <text x="630" y="295" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565C0">关键特征</text>
+
+  <g transform="translate(630, 320)">
+    <circle cx="8" cy="8" r="4" fill="#1565C0" />
+    <text x="20" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#212121">回复力与位移成正比</text>
+  </g>
+  <g transform="translate(630, 350)">
+    <circle cx="8" cy="8" r="4" fill="#1565C0" />
+    <text x="20" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#212121">方向始终指向平衡位置</text>
+  </g>
+  <g transform="translate(630, 380)">
+    <circle cx="8" cy="8" r="4" fill="#1565C0" />
+    <text x="20" y="13" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#212121">是最基本、最重要的机械振动形式</text>
+  </g>
+
+  
+  <path fill="#42A5F5" fill-opacity="0.1" d="M68,450 H1212 A8,8 0 0 1 1220,458 V522 A8,8 0 0 1 1212,530 H68 A8,8 0 0 1 60,522 V458 A8,8 0 0 1 68,450 Z" />
+
+  <text x="90" y="485" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1565C0">典型实例</text>
+  <text x="90" y="510" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#757575">
+    弹簧振子 · 单摆 · 复摆 · 音叉振动 · 分子振动
+  </text>
+
+  
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0" />
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">03</text>
+</svg>

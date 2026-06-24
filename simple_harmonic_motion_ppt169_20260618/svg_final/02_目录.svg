@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#42A5F5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="1280" height="80" fill="#1565C0"/>
+  <text x="60" y="52" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="bold" fill="white">目录</text>
+  <text x="1100" y="52" font-family="Arial, sans-serif" font-size="18" fill="white" fill-opacity="0.8">CONTENTS</text>
+
+  <!-- Content area -->
+  <!-- Left column -->
+  <g transform="translate(80, 120)">
+    <!-- Item 1 -->
+    <circle cx="20" cy="25" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">01</text>
+    <text x="60" y="30" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">基本概念</text>
+    <text x="60" y="52" font-family="Arial, sans-serif" font-size="14" fill="#757575">Definition &amp; Restoring Force</text>
+
+    <!-- Item 2 -->
+    <circle cx="20" cy="115" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">02</text>
+    <text x="60" y="120" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">动力学分析</text>
+    <text x="60" y="142" font-family="Arial, sans-serif" font-size="14" fill="#757575">Dynamics &amp; Equation of Motion</text>
+
+    <!-- Item 3 -->
+    <circle cx="20" cy="205" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">03</text>
+    <text x="60" y="210" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">核心物理量</text>
+    <text x="60" y="232" font-family="Arial, sans-serif" font-size="14" fill="#757575">Amplitude, Period, Frequency, Phase</text>
+
+    <!-- Item 4 -->
+    <circle cx="20" cy="295" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">04</text>
+    <text x="60" y="300" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">速度与加速度</text>
+    <text x="60" y="322" font-family="Arial, sans-serif" font-size="14" fill="#757575">Velocity &amp; Acceleration</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <rect x="540" y="120" width="2" height="360" fill="#E0E0E0"/>
+
+  <!-- Right column -->
+  <g transform="translate(600, 120)">
+    <!-- Item 5 -->
+    <circle cx="20" cy="25" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">05</text>
+    <text x="60" y="30" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">能量特征</text>
+    <text x="60" y="52" font-family="Arial, sans-serif" font-size="14" fill="#757575">Kinetic, Potential &amp; Total Energy</text>
+
+    <!-- Item 6 -->
+    <circle cx="20" cy="115" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">06</text>
+    <text x="60" y="120" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">典型实例</text>
+    <text x="60" y="142" font-family="Arial, sans-serif" font-size="14" fill="#757575">Spring-Mass &amp; Pendulum</text>
+
+    <!-- Item 7 -->
+    <circle cx="20" cy="205" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">07</text>
+    <text x="60" y="210" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">应用场景</text>
+    <text x="60" y="232" font-family="Arial, sans-serif" font-size="14" fill="#757575">Applications</text>
+
+    <!-- Item 8 -->
+    <circle cx="20" cy="295" r="24" fill="url(#titleGradient)"/>
+    <text x="20" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">08</text>
+    <text x="60" y="300" font-family="Source Han Sans CN, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="bold" fill="#212121">章节小结</text>
+    <text x="60" y="322" font-family="Arial, sans-serif" font-size="14" fill="#757575">Summary</text>
+  </g>
+
+  <!-- Bottom decorative wave -->
+  <path d="M0,620 Q320,580 640,620 Q960,660 1280,620 L1280,720 L0,720 Z" fill="#1565C0" fill-opacity="0.05"/>
+
+  <!-- Footer -->
+  <rect x="0" y="680" width="1280" height="40" fill="#1565C0"/>
+  <text x="1180" y="706" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="white">02</text>
+</svg>
